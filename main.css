@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: #202C36;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.container {
+    max-width: 1171px;
+    margin: auto;
+}
+
+header {
+    background: #2B3844;
+
+}
+
+.nav__header {
+    padding: 23px 0 23px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.input__chec {
+    background-color: #2B3844;
+    padding: 30px 90px;
+    width: 480px;
+    border-radius: 1px;
+    color: white;
+    margin-top: 48px;
+    border: none;
+}
+
+.img__section {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    padding: 0 30px;
+}
+
+.input__chec::placeholder {
+    color: white;
+}
+
+.input {
+    position: relative;
+}
+
+.uno {
+    width: 500px;
+    font-size: 18px;
+    padding: 40px 24px;
+}
+.alan{
+    font-size: 18px;
+    width: 500px;
+}
+.uno__img{
+    width: 265px;
+}
+.card {
+    width: 265px;
+    margin-bottom: 50px;
+    margin-top: 48px;
+    background-color: #2B3844;
+    color: white;
+    border-radius: 5px;
+}
+
+.brazil {
+    font-size: 18px;
+    padding: 32px 103px 32px;
+}
+.card__not{
+     width: 260px;
+    margin-bottom: 50px;
+    margin-top: 48px;
+    background-color: #2B3844;
+    color: white;
+    border-radius: 5px;
+}
+.Germany {
+    font-size: 18px;
+    padding: 45px 100px 39px;
+}
+
+h3 {
+    padding: 32px 93px;
+}
+
+.section__card {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 834px) {
+    .nav__header p {
+        font-family: "Nunito Sans", sans-serif;
+        width: 90px;
+        font-size: 18px;
+    }
+
+    .nav__header h2 {
+        font-size: 18px;
+        width: 177px;
+    }
+
+    .container {
+        padding: 0 34px;
+    }
+
+    .input__chec {
+        width: 100%;
+    }
+
+    .section__card{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .container{
+        padding: 0 34px;
+    }
+}
+
+@media (max-width: 540px) {
+    .nav__header h2 {
+        font-family: "Nunito Sans", sans-serif;
+        width: 135px;
+        font-size: 14px;
+    }
+
+    .nav__header p {
+        font-size: 12px;
+        width: 60px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .input__chec {
+        width: 100%;
+
+    }
+
+    .section__card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container{
+        padding: 0 56px;
+    }
+
+}
